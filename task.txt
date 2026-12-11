@@ -1,0 +1,61 @@
+EXAMACE PK - TASK GUIDE
+
+A) FEATURES
+[ ] Topic name, pasted text, PDF or course outline as input
+[ ] Easy, Medium, Hard levels
+[ ] 20 MCQs, 20 short, 5 long, 1 scenario question
+[ ] Answers stay hidden until you submit yours
+[ ] Accuracy %, correct points, missing points, proper answer
+[ ] Dashboard, weak topics, retry wrong, download
+[ ] Optional own API key
+
+B) GET A FREE GROQ KEY
+1. Open https://console.groq.com and sign up.
+2. Open "API Keys" and click "Create API Key".
+3. Copy the key and keep it private.
+
+C) UPLOAD TO GITHUB
+1. Sign up or log in at https://github.com
+2. Click "+" (top right), then "New repository".
+3. Name it examace-pk and click "Create repository".
+4. Click "uploading an existing file".
+5. Drag in app.py, requirements.txt and task.txt.
+6. Click "Commit changes".
+
+D) DEPLOY ON STREAMLIT COMMUNITY CLOUD
+1. Open https://share.streamlit.io and sign in with GitHub.
+2. Click "Create app" and choose to deploy from GitHub.
+3. Repository: your examace-pk. Branch: main. Main file: app.py
+4. Open "Advanced settings".
+5. In the "Secrets" box paste this line, with your real key inside the quotes:
+
+   GROQ_API_KEY = "paste_your_key_here"
+
+6. Save, then click "Deploy". Wait a few minutes.
+
+Never upload your key to GitHub.
+
+E) OPTIONAL: RUN ON YOUR OWN COMPUTER
+1. Install Python from https://python.org
+2. Open a terminal in the project folder.
+3. Run: pip install -r requirements.txt
+4. Create a folder named .streamlit with a file secrets.toml inside,
+   containing the same GROQ_API_KEY line. Do not upload this file.
+5. Run: streamlit run app.py
+
+F) TESTING CHECKLIST
+[ ] Type "CPU scheduling", click "Use this topic"
+[ ] Generate MCQs; check one right and one wrong answer
+[ ] Answer two short questions and click "Check my answers"
+[ ] Check one long answer and the scenario
+[ ] Open Dashboard, retry wrong questions, download the file
+[ ] Upload a text PDF, then a scanned PDF (should show an error)
+[ ] Paste a course outline and click "Find topics"
+[ ] Open the app on your phone
+
+G) GOOD TO KNOW
+- Free limits are small. Generating 20 questions may pause while waiting.
+- Check your limits on the "Limits" page in the Groq console.
+- Your questions and scores are lost if you refresh the page.
+- If you see an error, copy the full message (or the Streamlit "Manage app"
+  logs) and ask for help. Remove any API key before sharing.
